@@ -16,31 +16,6 @@ I love to architect **digital ecosystems**. Based in Portugal, with 10+ years de
 
 ---
 
-### 📊 Impact by the Numbers
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/%24100M+-TVL%20Added-2ea44f?style=for-the-badge"/>
-      <br/><sub><b>DeFi Liquidity</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/150M+-Users%20Served-blue?style=for-the-badge"/>
-      <br/><sub><b>Global Reach</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/380K+-DAO%20Voters-purple?style=for-the-badge"/>
-      <br/><sub><b>Largest NEAR Vote</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/4%20%E2%86%92%20150+-Team%20Scale-orange?style=for-the-badge"/>
-      <br/><sub><b>Org Growth</b></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🎯 Core Focus
 
 ```typescript
