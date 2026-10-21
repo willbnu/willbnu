@@ -1,85 +1,63 @@
+<h1 align="center">William Finger</h1>
+
 <p align="center">
-  <em>Product Designer & AI Architect</em>
+  <em>Product Designer & AI Architect · Co-founder of <a href="https://geneziz.app">Geneziz</a></em>
 </p>
 
 <p align="center">
+  <a href="https://geneziz.app"><img src="https://img.shields.io/badge/Geneziz-Local--first%20AI%20knowledge-8B5CF6?style=for-the-badge"/></a>
   <a href="https://willfinger.com"><img src="https://img.shields.io/badge/Portfolio-willfinger.com-8B5CF6?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/willfinger/"><img src="https://img.shields.io/badge/LinkedIn-William%20Finger-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:william@willfinger.com"><img src="https://img.shields.io/badge/Email-william%40willfinger.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
+
+---
+
+### 🧠 What I'm building — [Geneziz](https://geneziz.app)
+
+A **local-first AI knowledge engine**. Every link you save becomes plain Markdown on
+your own machine — AI organizes it, you search it by meaning, and you can ask
+questions across your entire library. No subscription, no lock-in: your knowledge
+base is a folder you own.
+
+- 🗂️ Local-first — your library lives as plain Markdown files on your computer
+- 🔎 Semantic + full-text search that understands meaning
+- 🤖 Ask questions across everything you've saved, with conversational memory
+- 🧩 Local MCP server — agents like Claude and Cursor can search your library and write notes back
+- 💻 Mac, Windows + browser extension · English · Português · 日本語
+- 💳 One-time purchase — no subscription, bring your own AI key
+
+👉 **[geneziz.app](https://geneziz.app)**
 
 ---
 
 ### 👋 About Me
 
-I love to architect **digital ecosystems**. Based in Portugal, with 10+ years designing products across three continents.
+I love to architect **digital ecosystems**. Based in Portugal, with 10+ years
+designing products across three continents — from fintech and DeFi protocols to
+local-first AI software.
 
----
-
-### 🎯 Core Focus
+**Previously:** design lead on **Sweat Economy** (150M+ users), **Tomb Finance**
+($100M+ TVL) and **Astraly** (0→30K community) — full case studies at
+[willfinger.com](https://willfinger.com).
 
 ```typescript
 const william = {
-  
+
   role: "Principal Product Designer & AI Architect",
+  building: "Geneziz — local-first AI knowledge engine",
 
   currentFocus: [
-    "DeFi Protocols",
+    "Local-first AI Software",
     "AI Agents & LLM Interfaces",
-    "Yield Systems"
+    "Product Systems"
   ],
 
   disciplines: {
-    strategic: ["Revenue Optimization", "Retention Mechanics", "Tokenomics Design", "CRO"],
-    technical: ["Web3 Governance", "DeFi/FinTech Architecture", "ZK Applications"],
+    strategic: ["Product Strategy", "Revenue Optimization", "Retention Mechanics", "CRO"],
+    technical: ["AI/LLM Product Architecture", "Design Systems", "Web3 & DeFi (background)"],
     leadership: ["Design Operations", "Team Scaling", "Cross-Cultural Management"]
   },
 
   philosophy: "Complexity kills conversion. I ruthlessly eliminate features that don't drive the core metric."
 };
 ```
-
----
-
-### 🚀 Featured Projects
-
-| Project | Challenge | Impact |
-|---------|-----------|--------|
-| **[Sweat Economy](https://willfinger.com/case-study/sweat-economy)** | Migrate 150M+ Web2 users on-chain | Record-breaking DAO governance |
-| **[Astraly Labs](https://willfinger.com/case-study/astraly-labs)** | Launch ZK Rollup from 0 → 30K users | Strategic partnerships secured |
-| **[Tomb Finance](https://willfinger.com/case-study/tomb-finance)** | Recover de-pegged stablecoin | **$100M+ TVL recovered** |
-| **[PremierSoft](https://willfinger.com/case-study/premiersoft)** | Scale design operations | 4 → 150+ team members |
-
-🔗 **View all case studies at [willfinger.com](https://willfinger.com)**
-
----
-
-### 💼 Career Timeline
-
-```
-2023 - 2025  ─── Sweat Economy     ─── Principal Product Designer
-2022         ─── Astraly Labs      ─── Principal Product Designer
-2021         ─── Tomb Finance      ─── Principal Product Designer
-2016 - 2022  ─── PremierSoft       ─── Senior Product Designer
-```
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobe-after-effects&logoColor=white"/>
-</p>
-
-
-<p align="center">
-  <a href="mailto:william@willfinger.com">
-    <img src="https://img.shields.io/badge/Get%20in%20Touch-william%40willfinger.com-8B5CF6?style=for-the-badge"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=willbnu&color=8B5CF6&style=flat-square"/>
-</p>
