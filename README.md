@@ -10,6 +10,10 @@
   <a href="https://geneziz.app"><img src="https://img.shields.io/badge/Geneziz-Local--first%20AI%20knowledge-8B5CF6?style=for-the-badge"/></a>
 </p>
 
+<p align="center">
+  <a href="https://geneziz.app"><img src="assets/geneziz-search-by-color.png" alt="Geneziz: remember the color? Geneziz finds it." width="100%"/></a>
+</p>
+
 ---
 
 ### What I'm building: [Geneziz](https://geneziz.app)
