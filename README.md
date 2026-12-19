@@ -1,63 +1,43 @@
 <h1 align="center">William Finger</h1>
 
 <p align="center">
-  <em>Product Designer & AI Architect · Co-founder of <a href="https://geneziz.app">Geneziz</a></em>
+  <em>Senior Product Designer · Founder of <a href="https://geneziz.app">Geneziz</a></em>
 </p>
 
 <p align="center">
-  <a href="https://geneziz.app"><img src="https://img.shields.io/badge/Geneziz-Local--first%20AI%20knowledge-8B5CF6?style=for-the-badge"/></a>
-  <a href="https://willfinger.com"><img src="https://img.shields.io/badge/Portfolio-willfinger.com-8B5CF6?style=for-the-badge"/></a>
-  <a href="https://www.linkedin.com/in/willfinger/"><img src="https://img.shields.io/badge/LinkedIn-William%20Finger-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://willfinger.com">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/willfinger/">LinkedIn</a> ·
+  <a href="https://geneziz.app">geneziz.app</a>
 </p>
 
 ---
 
-### 🧠 What I'm building — [Geneziz](https://geneziz.app)
+### What I'm building: [Geneziz](https://geneziz.app)
 
-A **local-first AI knowledge engine**. Every link you save becomes plain Markdown on
-your own machine — AI organizes it, you search it by meaning, and you can ask
-questions across your entire library. No subscription, no lock-in: your knowledge
-base is a folder you own.
+A local-first knowledge base, built with AI agents in swarms and loops. It is a desktop app for Mac and Windows, a browser extension, and a website. What you save stays on your computer as plain files. Other AI tools, Claude and GPT included, can search it through a local MCP server. Pay once, bring your own AI key.
 
-- 🗂️ Local-first — your library lives as plain Markdown files on your computer
-- 🔎 Semantic + full-text search that understands meaning
-- 🤖 Ask questions across everything you've saved, with conversational memory
-- 🧩 Local MCP server — agents like Claude and Cursor can search your library and write notes back
-- 💻 Mac, Windows + browser extension · English · Português · 日本語
-- 💳 One-time purchase — no subscription, bring your own AI key
-
-👉 **[geneziz.app](https://geneziz.app)**
+- I designed every screen and state of the app
+- I decided how it uses AI: it runs on your machine first and calls paid models only when needed
 
 ---
 
-### 👋 About Me
+### About me
 
-I love to architect **digital ecosystems**. Based in Portugal, with 10+ years
-designing products across three continents — from fintech and DeFi protocols to
-local-first AI software.
+Product designer with ten years in payments and banking, working remotely from Portugal. I design complex products end to end, and I build with AI tools every day.
 
-**Previously:** design lead on **Sweat Economy** (150M+ users), **Tomb Finance**
-($100M+ TVL) and **Astraly** (0→30K community) — full case studies at
-[willfinger.com](https://willfinger.com).
+- **Paybilt:** designed the checkout and payout flow, and built the design system the checkout runs on in production today
+- **Sweat Economy:** designed payout flows, gamification and DAO features for Sweatcoin and Sweat Wallet, and built Sweat Wallet's first AI chat MVP
+- **PremierSoft:** the company's first designer. Built the first Pix flow of Ailos Bank, still in production, and the PagueVeloz app, the first fintech app in Brazil to transact through Siri
+- **Astraly Labs and Tomb Finance:** as the only designer, took Starknet's first launchpad from zero to testnet in about four months, and built FTMPad end to end
 
-```typescript
-const william = {
+---
 
-  role: "Principal Product Designer & AI Architect",
-  building: "Geneziz — local-first AI knowledge engine",
+### What I work with
 
-  currentFocus: [
-    "Local-first AI Software",
-    "AI Agents & LLM Interfaces",
-    "Product Systems"
-  ],
+- **Design:** Figma, design systems and tokens, interaction design, prototyping, typography
+- **AI:** Claude Code, Cursor, AI agents, MCP, prompt engineering, design-to-code
+- **Domains:** fintech and payments, consumer apps, Web3
 
-  disciplines: {
-    strategic: ["Product Strategy", "Revenue Optimization", "Retention Mechanics", "CRO"],
-    technical: ["AI/LLM Product Architecture", "Design Systems", "Web3 & DeFi (background)"],
-    leadership: ["Design Operations", "Team Scaling", "Cross-Cultural Management"]
-  },
+---
 
-  philosophy: "Complexity kills conversion. I ruthlessly eliminate features that don't drive the core metric."
-};
-```
+Remote from Portugal, EU citizen. Open to full-time, contract and freelance work.
