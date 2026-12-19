@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://geneziz.app"><img src="assets/geneziz-search-by-color.png" alt="Geneziz: remember the color? Geneziz finds it." width="100%"/></a>
+  <a href="https://geneziz.app"><img src="assets/geneziz-search-by-color.png" alt="Geneziz: remember the color? Geneziz finds it." width="640"/></a>
 </p>
 
 ---
