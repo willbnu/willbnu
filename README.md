@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://geneziz.app"><img src="https://img.shields.io/badge/Geneziz-Local--first%20AI%20knowledge-8B5CF6?style=for-the-badge"/></a>
   <a href="https://willfinger.com"><img src="https://img.shields.io/badge/Portfolio-willfinger.com-8B5CF6?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/willfinger/"><img src="https://img.shields.io/badge/LinkedIn-William%20Finger-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://geneziz.app"><img src="https://img.shields.io/badge/Geneziz-Local--first%20AI%20knowledge-8B5CF6?style=for-the-badge"/></a>
 </p>
 
 ---
